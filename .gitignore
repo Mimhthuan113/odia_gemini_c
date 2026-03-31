@@ -1,0 +1,26 @@
+# GDMount Project Git Ignore
+
+# Binaries
+/bin/rclone.exe
+/bin/
+
+# Configurations (IMPORTANT: Sensitive data)
+/config/rclone.conf
+/config/*.conf
+
+# Caches and Temps
+/temp_cache/
+/temp_rclone/
+rclone.zip
+
+# Logs
+/logs/
+*.log
+
+# Windows System Files
+Thumbs.db
+Desktop.ini
+
+# Environment
+.env
+.env.local
